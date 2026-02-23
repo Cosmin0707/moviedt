@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: movie-tracker
+  config:
+    import:
+      "optional:file:.env[.properties]"
+
+tmdb:
+  api:
+    base-url: https://api.themoviedb.org/3
+    key: ${TMDB_API_KEY:NO_KEY_FOUND}
